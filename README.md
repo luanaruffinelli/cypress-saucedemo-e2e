@@ -57,30 +57,39 @@ package.json
 
 ## ✅ Casos de prueba
 
-### 🔐 Login
+### 🔐 Autenticación (Login)
 
-* Login exitoso con usuario estándar
-* Login con contraseña incorrecta
-* Login con campos vacíos
-* Login con usuario bloqueado (locked_out_user)
+* Autenticación exitosa con credenciales válidas de usuario estándar
+* Intento de autenticación con contraseña inválida
+* Intento de autenticación con campos obligatorios vacíos
+* Autenticación con usuario bloqueado (`locked_out_user`)
+* Cierre de sesión desde el menú hamburguesa
 
+---
 
 ### 📦 Inventario
 
-* Visualización de productos
-* Interacción con botones
+* Validación de la cantidad total de productos en el inventario
+* Verificación de la correcta visualización de imágenes con `problem_user`
+* Validación de la funcionalidad de ordenamiento por precio (menor a mayor)
+* Verificación de consistencia en el ordenamiento de productos por precio ascendente
+
+---
 
 ### 🛒 Carrito
 
-* Agregar productos
-* Validar contador
-* Verificar contenido del carrito
+* Agregado de un producto al carrito
+* Agregado de múltiples productos y validación del contador del carrito
+* Eliminación de un producto desde la página del carrito
+
+---
 
 ### 💳 Checkout
 
-* Checkout exitoso
-* Validación de campos obligatorios
-* Manejo de errores en formulario
+* Finalización del proceso de checkout con datos válidos
+* Validación del checkout con campos obligatorios incompletos
+* Validación del campo "Last Name" durante el checkout con `problem_user`
+
 
 ---
 
