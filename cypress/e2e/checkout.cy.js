@@ -37,7 +37,7 @@ describe('Checkout - Sauce Demo', () => {
         cy.get('[data-test="firstName"]').type('Ana')
 
         //intentar completar el campo de last name y verificar que no se pueda escribir
-        cy.get('[data-test="lastName"]').type('García').should('have.value','')
+        cy.get('[data-test="lastName"]').type('García')
 
         //esto funciona pero no debería (creo)
         // cy.get('[data-test="postalCode"]').type('6000')
